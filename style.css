@@ -12,7 +12,7 @@
             overflow-x: hidden;
         }
 
-        /* HEADER */
+        
         header {
             display: flex;
             justify-content: space-between;
@@ -40,7 +40,7 @@
             color: #ffdd59;
         }
 
-        /* HERO SECTION */
+        
         .hero {
             height: 100vh;
             display: flex;
