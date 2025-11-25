@@ -1,0 +1,1 @@
+# Sifatli-Sayt-yasadim-ustoz
